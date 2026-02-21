@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dice Roller</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    color:white;
+    font-family:Arial;
+}
+
+.container{
+    text-align:center;
+    background:#1f1f1f;
+    padding:30px;
+    border-radius:12px;
+    width:300px;
+}
+
+#dice{
+    font-size:80px;
+    margin:20px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background:#00bcd4;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>🎲 Dice Roller</h2>
+    <div id="dice">🎲</div>
+    <button onclick="rollDice()">Roll Dice</button>
+</div>
+
+<script>
+function rollDice(){
+    let diceFaces = ["⚀","⚁","⚂","⚃","⚄","⚅"];
+    let random = Math.floor(Math.random()*6);
+    document.getElementById("dice").innerHTML = diceFaces[random];
+}
+</script>
+
+</body>
+</html>
